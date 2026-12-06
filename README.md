@@ -131,7 +131,7 @@ AgriSense provides a machine-learning-based recommendation, not a guarantee of c
 
 ## Author
 
-**Amar Mishra**
+**Rahul Mishra**
 
 ---
 
